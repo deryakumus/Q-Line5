@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Fiyatlandırma</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+
+<body class="pricing-page">
+    <nav class="navbar">
+        <div class="logo">Q-Line Café</div>
+        <label class="theme-switch">
+            <input type="checkbox" id="darkModeToggle">
+            <span class="slider"></span>
+        </label>
+        <div class="nav-links">
+            <a href="index.html">Ana Sayfa</a>
+            <a href="currency/index.html">Döviz Çevirici</a>
+            <a href="team.html">Ekibimiz</a>
+            <a href="about.html">Hakkımızda</a>
+            <a href="contact.html">İletişim</a>
+    </nav>
+    </div>
+    </nav>
+
+
+    <h1 style="text-align:center; margin-top:40px;">
+        Fiyatlandırma & Workshop
+    </h1>
+
+    <section class="quote-section">
+        <h2>Ön Sipariş & Workshop Hesapla ☕</h2>
+
+        <!-- İçecek -->
+        <div class="form-group">
+            <label for="drinkType">İçeceklerimiz:</label>
+            <select id="drinkType">
+                <option value="0">İçecek İstemiyorum</option>
+                <option value="90">Espresso (90 TL)</option>
+                <option value="110">Latte (110 TL)</option>
+                <option value="130">Cold Brew (130 TL)</option>
+                <option value="40">Çay (40 TL)</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="drinkCount">Adet:</label>
+            <input type="number" id="drinkCount" min="0" value="0">
+        </div>
+
+        <!-- Tatlı -->
+        <div class="form-group">
+            <label for="dessertType">Tatlılarımız:</label>
+            <select id="dessertType">
+                <option value="0">Tatlı İstemiyorum</option>
+                <option value="150">Cheesecake (150 TL)</option>
+                <option value="130">Brownie (130 TL)</option>
+                <option value="160">San Sebastian (160 TL)</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="dessertCount">Adet:</label>
+            <input type="number" id="dessertCount" min="0" value="0">
+        </div>
+
+        <!-- Masa -->
+        <div class="form-group">
+            <label for="tableType">Rezervasyon Türü:</label>
+            <select id="tableType">
+                <option value="0">Standart Masa</option>
+                <option value="200">VIP Masa (+200 TL)</option>
+            </select>
+        </div>
+
+        <!-- Workshop -->
+        <div class="form-group">
+            <label for="workshopType">Atölye Seçimi:</label>
+            <select id="workshopType">
+                <option value="0">Atölye Katılımı Yok</option>
+                <option value="400">Kahve Workshop (400 TL)</option>
+                <option value="350">Mum Workshop (350 TL)</option>
+                <option value="500">Ayna Workshop (500 TL)</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="workshopCount">Workshop Katılımcı Sayısı:</label>
+            <input type="number" id="workshopCount" min="0" value="0">
+        </div>
+
+        <button id="btnHesapla">Hesapla</button>
+
+        <h3 id="resultArea">Toplam Tutar: 0 TL</h3>
+    </section>
+    <footer>
+        <p>© 2026 Q-Line Café – Tüm hakları saklıdır.</p>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Döviz Çevirici - Q-Line Café</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+    <div class="logo">Q-Line Café</div>
+    <label class="theme-switch">
+      <input type="checkbox" id="darkModeToggle">
+      <span class="slider"></span>
+    </label>
+    <nav class="nav-links"> <a href="../index.html">Ana Sayfa</a>
+      <a href="../teklif.html">Fiyatlandırma</a>
+      <a href="../team.html">Ekibimiz</a>
+      <a href="../about.html">Hakkımızda</a>
+      <a href="../contact.html">İletişim</a> </nav>
+  </header>
+  <section>
+  <div class="converter">
+    <h2>💱 Döviz Çevirici</h2>
+
+    <input type="number" id="amount" placeholder="Tutar gir">
+
+    <div class="row">
+      <select id="from">
+        <option value="USD">USD</option>
+        <option value="EUR">EUR</option>
+        <option value="TRY">TRY</option>
+      </select>
+
+      <span>➡</span>
+
+      <select id="to">
+        <option value="TRY">TRY</option>
+        <option value="USD">USD</option>
+        <option value="EUR">EUR</option>
+      </select>
+    </div>
+
+    <button id="convertBtn">Çevir</button>
+
+    <div id="result"></div>
+  </div>
+</section>
+<footer>
+        <p>© 2026 Q-Line Café – Tüm hakları saklıdır.</p>
+    </footer>
+  <script src="script.js"></script>
+</body>
+</html>
